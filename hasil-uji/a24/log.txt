@@ -1,0 +1,47 @@
+12-31 13:55:10.834  4405  4405 D AndroidRuntime: Shutting down VM
+12-31 13:55:12.122  4423  4423 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:55:12.122  4423  4423 D AndroidRuntime: CheckJNI is OFF
+12-31 13:55:12.143  4423  4423 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 13:55:12.146  4423  4423 D AndroidRuntime: Shutting down VM
+12-31 13:55:13.231  4433  4433 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:55:13.232  4433  4433 D AndroidRuntime: CheckJNI is OFF
+12-31 13:55:13.253  4433  4433 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 13:55:14.168  4433  4433 D AndroidRuntime: Shutting down VM
+12-31 13:55:15.460  4451  4451 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:55:15.461  4451  4451 D AndroidRuntime: CheckJNI is OFF
+12-31 13:55:15.482  4451  4451 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 13:55:15.485  4451  4451 D AndroidRuntime: Shutting down VM
+12-31 13:55:16.565  4462  4462 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:55:16.566  4462  4462 D AndroidRuntime: CheckJNI is OFF
+12-31 13:55:16.587  4462  4462 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 13:55:16.590  4462  4462 D AndroidRuntime: Shutting down VM
+12-31 13:55:20.985  4481  4481 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:55:20.985  4481  4481 D AndroidRuntime: CheckJNI is OFF
+12-31 13:55:21.007  4481  4481 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 13:55:21.013  4481  4481 D AndroidRuntime: Shutting down VM
+12-31 13:55:23.414  4499  4499 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:55:23.415  4499  4499 D AndroidRuntime: CheckJNI is OFF
+12-31 13:55:23.435  4499  4499 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 13:55:23.683  4499  4499 D AndroidRuntime: Shutting down VM
+12-31 13:55:26.004  4514  4514 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:55:26.005  4514  4514 D AndroidRuntime: CheckJNI is OFF
+12-31 13:55:26.026  4514  4514 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 13:55:26.030  4514  4514 D AndroidRuntime: Shutting down VM
+12-31 13:55:27.147  4531  4531 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:55:27.148  4531  4531 D AndroidRuntime: CheckJNI is OFF
+12-31 13:55:27.169  4531  4531 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-31 13:55:27.175  1640  1935 I WindowManager: Destroying surface Surface(name=id.urusanku.tema/id.urusanku.tema.Galeri) called by com.android.server.wm.WindowStateAnimator.destroySurface:2016 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:882 com.android.server.wm.WindowState.removeLocked:1456 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2484 com.android.server.wm.WindowManagerService.removeWindowLocked:2442 com.android.server.wm.WindowState$DeathRecipient.binderDied:1787 android.os.BinderProxy.sendDeathNotice:688 <bottom of call stack> 
+12-31 13:55:27.176  1640  2225 I WindowManager: Destroying surface Surface(name=id.urusanku.tema/id.urusanku.tema.Rumah) called by com.android.server.wm.WindowStateAnimator.destroySurface:2016 com.android.server.wm.WindowStateAnimator.destroySurfaceLocked:882 com.android.server.wm.WindowState.removeLocked:1456 com.android.server.wm.WindowManagerService.removeWindowInnerLocked:2484 com.android.server.wm.WindowManagerService.removeWindowLocked:2442 com.android.server.wm.WindowState$DeathRecipient.binderDied:1787 android.os.BinderProxy.sendDeathNotice:688 <bottom of call stack> 
+12-31 13:55:27.188  4531  4531 D AndroidRuntime: Shutting down VM
+12-31 13:55:29.270  4559  4559 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:55:29.271  4559  4559 D AndroidRuntime: CheckJNI is OFF
+12-31 13:55:29.292  4559  4559 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-31 13:55:29.570  4559  4559 D AndroidRuntime: Shutting down VM
+12-31 13:55:32.968  4579  4579 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:55:32.969  4579  4579 D AndroidRuntime: CheckJNI is OFF
+12-31 13:55:32.992  4579  4579 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-31 13:55:52.567  4579  4579 I AndroidRuntime: VM exiting with result code 0.
+12-31 13:55:52.707  4676  4676 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:55:52.708  4676  4676 D AndroidRuntime: CheckJNI is OFF
+12-31 13:55:52.764  4676  4676 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-31 13:55:52.779  4676  4676 D AndroidRuntime: Shutting down VM

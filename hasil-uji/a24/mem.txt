@@ -1,0 +1,45 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 97910 Realtime: 97910
+
+** MEMINFO in pid 2760 [id.urusanku.tema] **
+                   Pss  Private  Private  SwapPss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------
+  Native Heap    11009    10892        0        0    28672    21252     7419
+  Dalvik Heap    23466    23304        0        0    30188    26092     4096
+ Dalvik Other      426      424        0        0                           
+        Stack      352      352        0        0                           
+       Ashmem        4        4        0        0                           
+    Other dev        8        0        8        0                           
+     .so mmap     1859      160      172        0                           
+    .apk mmap      375        0      204        0                           
+    .ttf mmap       45        0       12        0                           
+    .dex mmap      100        4       96        0                           
+    .oat mmap     1393        0      144        0                           
+    .art mmap     1160      532        0        0                           
+   Other mmap        9        4        0        0                           
+      Unknown      285      268        0        0                           
+        TOTAL    40491    35944      636        0    58860    47344    11515
+ 
+ App Summary
+                       Pss(KB)
+                        ------
+           Java Heap:    23836
+         Native Heap:    10892
+                Code:      792
+               Stack:      352
+            Graphics:        0
+       Private Other:      708
+              System:     3911
+ 
+               TOTAL:    40491       TOTAL SWAP PSS:        0
+ 
+ Objects
+               Views:       10         ViewRootImpl:        2
+         AppContexts:        4           Activities:        2
+              Assets:        8        AssetManagers:        2
+       Local Binders:       16        Proxy Binders:       19
+       Parcel memory:        4         Parcel count:       18
+    Death Recipients:        0      OpenSSL Sockets:        0
+ 
+ SQL
