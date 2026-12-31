@@ -1,0 +1,7 @@
+12-31 13:55:49.356   521  2393 W ActivityTaskManager: Force removing ActivityRecord{bb16dfd u0 id.urusanku.tema/.Rumah t9 f}}: app died, no saved state
+12-31 13:55:49.366   521  2393 W ActivityTaskManager: Force removing ActivityRecord{881fee5 u0 id.urusanku.tema/.Galeri t8 f}}: app died, no saved state
+12-31 13:55:56.281  5849  5849 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 13:55:56.302  5849  5849 I AndroidRuntime: Using default boot image
+12-31 13:55:56.303  5849  5849 I AndroidRuntime: Leaving lock profiling enabled
+12-31 13:55:56.642  5849  5849 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-31 13:56:34.801  5849  5849 I AndroidRuntime: VM exiting with result code 0.

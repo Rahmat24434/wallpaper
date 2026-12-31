@@ -1,0 +1,238 @@
++ K=hasil-uji/a34
++ V=34
++ mkdir -p hasil-uji/a34
++ P=id.urusanku.tema
++ A 120 install -r tema/Tema-HP-Urusanku.apk
++ timeout 120 adb install -r tema/Tema-HP-Urusanku.apk
+Performing Streamed Install
+Success
+++ A 20 shell wm size
+++ timeout 20 adb shell wm size
+++ grep -oE '[0-9]+x[0-9]+'
+++ tail -1
++ S=1080x1920
++ W=1080
++ H=1920
++ echo 'layar 1080 1920'
+layar 1080 1920
++ A 20 logcat -c
++ timeout 20 adb logcat -c
++ A 30 shell input keyevent 82
++ timeout 30 adb shell input keyevent 82
++ A 30 shell am start -W -n id.urusanku.tema/.Galeri
++ timeout 30 adb shell am start -W -n id.urusanku.tema/.Galeri
+Starting: Intent { cmp=id.urusanku.tema/.Galeri }
+Status: ok
+LaunchState: COLD
+Activity: id.urusanku.tema/.Galeri
+TotalTime: 2418
+WaitTime: 2428
+Complete
++ F 1-galeri 6
++ sleep 6
++ A 60 exec-out screencap -p
++ timeout 60 adb exec-out screencap -p
++ T 250 620
++ A 20 shell input tap 270 1190
++ timeout 20 adb shell input tap 270 1190
++ F 2-lihat 4
++ sleep 4
++ A 60 exec-out screencap -p
++ timeout 60 adb exec-out screencap -p
++ G 800 500 200 500 200
++ A 20 shell input swipe 864 960 216 960 200
++ timeout 20 adb shell input swipe 864 960 216 960 200
++ F 3-geser 3
++ sleep 3
++ A 60 exec-out screencap -p
++ timeout 60 adb exec-out screencap -p
++ T 500 925
++ A 20 shell input tap 540 1776
++ timeout 20 adb shell input tap 540 1776
++ F 4-pakai 6
++ sleep 6
++ A 60 exec-out screencap -p
++ timeout 60 adb exec-out screencap -p
++ ATAS
++ A 30 shell dumpsys activity activities
++ timeout 30 adb shell dumpsys activity activities
++ grep -iE 'mResumedActivity|topResumedActivity|mFocusedActivity'
++ head -1
+    topResumedActivity=ActivityRecord{881fee5 u0 id.urusanku.tema/.Galeri t8}
++ '[' 34 -ge 29 ']'
++ A 30 shell cmd role add-role-holder android.app.role.HOME id.urusanku.tema
++ timeout 30 adb shell cmd role add-role-holder android.app.role.HOME id.urusanku.tema
++ A 30 shell am start -W -a android.intent.action.MAIN -c android.intent.category.HOME
++ timeout 30 adb shell am start -W -a android.intent.action.MAIN -c android.intent.category.HOME
+Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] }
+Status: ok
+LaunchState: WARM
+Activity: id.urusanku.tema/.Rumah
+TotalTime: 389
+WaitTime: 528
+Complete
++ F 5-rumah 6
++ sleep 6
++ A 60 exec-out screencap -p
++ timeout 60 adb exec-out screencap -p
++ ATAS
++ A 30 shell dumpsys activity activities
++ timeout 30 adb shell dumpsys activity activities
++ grep -iE 'mResumedActivity|topResumedActivity|mFocusedActivity'
++ head -1
+      topResumedActivity=ActivityRecord{bb16dfd u0 id.urusanku.tema/.Rumah t9}
++ A 30 shell input keyevent 3
++ timeout 30 adb shell input keyevent 3
++ F 6-rumah 3
++ sleep 3
++ A 60 exec-out screencap -p
++ timeout 60 adb exec-out screencap -p
++ G 800 600 200 600 180
++ A 20 shell input swipe 864 1152 216 1152 180
++ timeout 20 adb shell input swipe 864 1152 216 1152 180
++ F 7-hal2 2
++ sleep 2
++ A 60 exec-out screencap -p
++ timeout 60 adb exec-out screencap -p
++ A 30 shell input keyevent 3
++ timeout 30 adb shell input keyevent 3
++ sleep 2
++ G 500 700 500 300 200
++ A 20 shell input swipe 540 1344 540 576 200
++ timeout 20 adb shell input swipe 540 1344 540 576 200
++ F 8-laci 2
++ sleep 2
++ A 60 exec-out screencap -p
++ timeout 60 adb exec-out screencap -p
++ G 500 800 500 400 200
++ A 20 shell input swipe 540 1536 540 768 200
++ timeout 20 adb shell input swipe 540 1536 540 768 200
++ F 9-laci2 2
++ sleep 2
++ A 60 exec-out screencap -p
++ timeout 60 adb exec-out screencap -p
++ A 20 shell input keyevent 4
++ timeout 20 adb shell input keyevent 4
++ F 10-kembali 2
++ sleep 2
++ A 60 exec-out screencap -p
++ timeout 60 adb exec-out screencap -p
++ A 20 shell input swipe 172 1190 172 1190 900
++ timeout 20 adb shell input swipe 172 1190 172 1190 900
++ F 11-menu 1
++ sleep 1
++ A 60 exec-out screencap -p
++ timeout 60 adb exec-out screencap -p
++ A 20 shell input keyevent 4
++ timeout 20 adb shell input keyevent 4
++ sleep 1
++ A 20 shell input swipe 540 844 540 844 900
++ timeout 20 adb shell input swipe 540 844 540 844 900
++ F 12-kosong 1
++ sleep 1
++ A 60 exec-out screencap -p
++ timeout 60 adb exec-out screencap -p
++ A 20 shell input keyevent 4
++ timeout 20 adb shell input keyevent 4
++ sleep 1
++ T 150 950
++ A 20 shell input tap 162 1824
++ timeout 20 adb shell input tap 162 1824
++ F 13-dok 4
++ sleep 4
++ A 60 exec-out screencap -p
++ timeout 60 adb exec-out screencap -p
++ ATAS
++ A 30 shell dumpsys activity activities
++ timeout 30 adb shell dumpsys activity activities
++ head -1
++ grep -iE 'mResumedActivity|topResumedActivity|mFocusedActivity'
+    topResumedActivity=ActivityRecord{7c1c3a u0 com.google.android.dialer/.extensions.GoogleDialtactsActivity t10}
++ A 30 shell input keyevent 3
++ timeout 30 adb shell input keyevent 3
++ F 14-pulang 2
++ sleep 2
++ A 60 exec-out screencap -p
++ timeout 60 adb exec-out screencap -p
++ ATAS
++ A 30 shell dumpsys activity activities
++ timeout 30 adb shell dumpsys activity activities
++ grep -iE 'mResumedActivity|topResumedActivity|mFocusedActivity'
++ head -1
+      topResumedActivity=ActivityRecord{bb16dfd u0 id.urusanku.tema/.Rumah t9}
++ G 500 350 500 700 200
++ A 20 shell input swipe 540 672 540 1344 200
++ timeout 20 adb shell input swipe 540 672 540 1344 200
++ F 15-notif 2
++ sleep 2
++ A 60 exec-out screencap -p
++ timeout 60 adb exec-out screencap -p
++ A 30 shell input keyevent 4
++ timeout 30 adb shell input keyevent 4
++ sleep 1
++ A 30 shell dumpsys gfxinfo id.urusanku.tema
++ timeout 30 adb shell dumpsys gfxinfo id.urusanku.tema
++ head -40
++ A 30 shell dumpsys meminfo id.urusanku.tema
++ timeout 30 adb shell dumpsys meminfo id.urusanku.tema
++ head -45
++ A 30 shell am force-stop id.urusanku.tema
++ timeout 30 adb shell am force-stop id.urusanku.tema
++ sleep 2
++ A 30 shell am start -W -a android.intent.action.MAIN -c android.intent.category.HOME
++ timeout 30 adb shell am start -W -a android.intent.action.MAIN -c android.intent.category.HOME
++ tail -6
+Status: ok
+LaunchState: UNKNOWN (0)
+Activity: id.urusanku.tema/.Rumah
+TotalTime: 0
+WaitTime: 4
+Complete
++ F 16-dingin 3
++ sleep 3
++ A 60 exec-out screencap -p
++ timeout 60 adb exec-out screencap -p
++ A 60 shell monkey -p id.urusanku.tema -s 7 --pct-syskeys 0 --pct-appswitch 0 --throttle 40 1500
++ timeout 60 adb shell monkey -p id.urusanku.tema -s 7 --pct-syskeys 0 --pct-appswitch 0 --throttle 40 1500
++ tail -4
+args: [-p, id.urusanku.tema, -s, 7, --pct-syskeys, 0, --pct-appswitch, 0, --throttle, 40, 1500]
+ arg: "-p"
+ arg: "id.urusanku.tema"
+ arg: "-s"
+ arg: "7"
+ arg: "--pct-syskeys"
+ arg: "0"
+ arg: "--pct-appswitch"
+ arg: "0"
+ arg: "--throttle"
+ arg: "40"
+ arg: "1500"
+data="id.urusanku.tema"
+data="7"
+arg="--pct-syskeys" mCurArgData="null" mNextArg=5 argwas="--pct-syskeys" nextarg="0"
+data="0"
+arg="--pct-appswitch" mCurArgData="null" mNextArg=7 argwas="--pct-appswitch" nextarg="0"
+data="0"
+arg="--throttle" mCurArgData="null" mNextArg=9 argwas="--throttle" nextarg="40"
+data="40"
+    // Injection Failed
+    // Injection Failed
+Events injected: 1500
+## Network stats: elapsed time=38114ms (0ms mobile, 0ms wifi, 38114ms not connected)
++ A 30 shell input keyevent 3
++ timeout 30 adb shell input keyevent 3
++ F 17-monyet 3
++ sleep 3
++ A 60 exec-out screencap -p
++ timeout 60 adb exec-out screencap -p
++ A 40 logcat -d
++ timeout 40 adb logcat -d
++ grep -iE 'TemaHP|FATAL|AndroidRuntime|urusanku.*(crash|died|ANR)|VerifyError|dalvik.*urusanku'
++ head -60
++ A 20 shell dumpsys wallpaper
++ timeout 20 adb shell dumpsys wallpaper
++ head -30
++ wc -l hasil-uji/a34/log.txt
+7 hasil-uji/a34/log.txt
++ echo selesai
+selesai

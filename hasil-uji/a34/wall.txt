@@ -1,0 +1,30 @@
+mDefaultWallpaperComponent=null
+mImageWallpaper=ComponentInfo{com.android.systemui/com.android.systemui.wallpapers.ImageWallpaper}
+System wallpaper state:
+ User 0: id=6: mWhich=3: mSystemWasBoth=true
+ Display state:
+  displayId=0
+  mWidth=3840  mHeight=1920
+  mPadding=Rect(0, 0 - 0, 0)
+  mCropHint=Rect(0, 0 - 0, 0)
+  mName=
+  mAllowBackup=true
+  mWallpaperComponent=ComponentInfo{com.android.systemui/com.android.systemui.wallpapers.ImageWallpaper}
+  mWallpaperDimAmount=0.0
+  isColorExtracted=false
+  mUidToDimAmount:
+  Wallpaper connection com.android.server.wallpaper.WallpaperManagerService$WallpaperConnection@bbe2719:
+     mDisplayId=0
+     mToken=android.os.Binder@261f08d
+     mEngine=android.service.wallpaper.IWallpaperEngine$Stub$Proxy@9bd53dc
+    mService=android.service.wallpaper.IWallpaperService$Stub$Proxy@d51ece5
+    mLastDiedTime=-176583
+Lock wallpaper state:
+Fallback wallpaper state:
+ User 0: id=1: mWhich=1: mSystemWasBoth=false
+ Display state:
+  displayId=0
+  mWidth=3840  mHeight=1920
+  mPadding=Rect(0, 0 - 0, 0)
+  mCropHint=Rect(0, 0 - 0, 0)
+  mName=
