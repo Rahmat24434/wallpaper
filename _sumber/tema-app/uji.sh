@@ -1,0 +1,1 @@
+cd /home/claude/walpaper/tema-app; javac -nowarn -d kelas-uji $(find tiru -name "*.java") src/id/urusanku/tema/{Sistem,Tema,Warna,Bentuk,Glif,Gambar,Layar}.java 2>&1 | grep -v "Picked\|^Note"; java -Djava.awt.headless=true -cp kelas-uji uji.Uji assets "$@" 2>&1 | grep -v Picked

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="id.urusanku.tema" android:versionCode="1" android:versionName="1.0">
+  <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="34"/>
+  <uses-permission android:name="android.permission.SET_WALLPAPER"/>
+  <uses-permission android:name="android.permission.EXPAND_STATUS_BAR"/>
+  <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES"/>
+  <queries>
+    <intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent>
+    <intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.HOME"/></intent>
+    <intent><action android:name="android.intent.action.DIAL"/></intent>
+    <intent><action android:name="android.intent.action.SENDTO"/><data android:scheme="smsto"/></intent>
+    <intent><action android:name="android.intent.action.VIEW"/><data android:scheme="https"/></intent>
+    <intent><action android:name="android.media.action.STILL_IMAGE_CAMERA"/></intent>
+    <intent><action android:name="android.intent.action.SHOW_ALARMS"/></intent>
+  </queries>
+  <application android:label="Tema HP Urusanku" android:icon="@mipmap/ikon" android:theme="@style/Tema" android:allowBackup="true" android:hardwareAccelerated="true" android:largeHeap="true">
+    <activity android:name=".Galeri" android:label="Tema HP" android:exported="true" android:screenOrientation="portrait" android:launchMode="singleTask" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|keyboard|navigation|uiMode|fontScale|locale|layoutDirection">
+      <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+    </activity>
+    <activity android:name=".Rumah" android:exported="true" android:theme="@style/Rumah" android:screenOrientation="portrait" android:launchMode="singleTask" android:stateNotNeeded="true" android:clearTaskOnLaunch="true" android:excludeFromRecents="true" android:taskAffinity="id.urusanku.tema.rumah" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|keyboard|navigation|uiMode|fontScale|locale|layoutDirection">
+      <intent-filter android:priority="1"><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.HOME"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+    </activity>
+  </application>
+</manifest>

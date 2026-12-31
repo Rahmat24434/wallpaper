@@ -1,0 +1,51 @@
+# id|nama|kelompok|latar|bentuk|gaya|warna|glif|aksen|teks|jam|huruf|dok|ukuran
+subuh|Subuh di Sungai|Gelap Nusantara Alam|subuh|super|kaca|40FFF3D6|FFF4DC|FFCF7A|FFFFFF|tengah|josefin|kotak|1
+rumah|Rumah Panggung|Gelap Nusantara|rumah|lembut|gradasi|F2A65A,B8503F|FFF6E6|FFC46B|FFFFFF|kiri|serif|pil|1
+sawah|Sawah Pagi|Terang Nusantara Alam|teras|daun|warna|3F7D2C,6AA539,C99A1F,8A5A2E|FFFFFF|2F6B2F|17301A|tengah|quicksand|kotak|1
+teh|Kebun Teh|Terang Nusantara Alam|teh|bunga|isi|F7F4E4|3F7A2A|3F7A2A|16321A|besar|comfortaa|pil|1
+candi|Fajar Candi|Gelap Nusantara|stupa|kotak|kaca|38FFFFFF|FFFFFF|FFD9A0|FFFFFF|tengah|garamond|kotak|1
+gerbang|Gerbang Fajar|Gelap Nusantara|gerbang|super|warna|A5583F,8A6A5E,4F7A4A,4A5CB0|FFF3E2|FFC090|FFFFFF|kiri|serif|kotak|1
+pinisi|Pinisi|Gelap Nusantara|pinisi|bulat|gradasi|FFD08A,E8764F|3A1B2E|FFD08A|FFFFFF|tengah|serif|pil|1
+padi|Padi Emas|Terang Nusantara Alam|padi|super|isi|FFF6DC|9A5A10|7A4308|3A2306|tengah|serif|kotak|1
+warung|Warung Malam|Gelap Nusantara Lucu|warung|kotak|warna|E2473F,2F8FD0,E8A520,F4EBDD|10163A|FFD257|FFFFFF|kartu|titan|kotak|1
+layangan|Musim Layangan|Terang Nusantara Lucu|layang|wajik|warna|FF4D4D,2F6BFF,FF9A1F,12A87C,7A3DFF|FFFFFF|D6336C|17305E|papan|quicksand|pil|1.04
+enggang|Enggang|Terang Nusantara Alam|enggang|bulat|isi|2A1840|FFD08A|B23A2E|2A1840|papan|josefin|tanpa|1
+kawung|Kawung Emas|Gelap Nusantara|kawung|bunga|tepi|0B1F4D,F0B850|F0B850|F0B850|FFF1CF|papan|serif|kotak|1.02
+megamendung|Megamendung|Gelap Nusantara|mendung|awan|isi|FFF6E6|163A7D|FFB87A|FFFFFF|papan|quicksand|pil|1.02
+ombak|Sasirangan Ombak|Gelap Nusantara|sasir_ombak|bulat|isi|FFF4E0|7A1F6E|FFD257|FFFFFF|papan|quicksand|pil|1
+kambang|Sasirangan Kambang|Gelap Nusantara|sasir_kambang|bunga|warna|FF7AB8,FFC93D,5A8BFF,B57AFF|1A1450|FFD257|FFFFFF|papan|comfortaa|kotak|1.03
+tegel|Tegel Lawas|Terang Nusantara|tegel|kotak|warna|B23A34,1F5A56,C98A1F,23303F|F7ECD8|B23A34|23303F|papan|serif|kotak|1
+sutra|Sutra|Gelap|sutra|super|kaca|42FFFFFF|FFFFFF|FFE0C0|FFFFFF|besar|raleway|kotak|1
+zamrud|Zamrud|Gelap|satin|segi6|garis|E9D28A|E9D28A|E9D28A|FFFFFF|jarum|serif|tanpa|1
+kolambola|Kolam Bola|Terang Lucu|kolam_bola|bulat|empuk|FF7F6B,FFB84D,63B8B4,3C6E91,F25F7A|FFFFFF|E0563F|3A2A28|tengah|titan|pil|1.02
+permen|Permen|Gelap Lucu|rantai|lembut|empuk|FF5C8A,FFB24D,35C9C1,7A6CFF|FFFFFF|FFD0E4|FFFFFF|tengah|titan|pil|1.02
+raksa|Logam Cair|Gelap|raksa|super|kaca|3A8A6BFF|FFFFFF|7FE9FF|FFFFFF|papan|orbitron|tanpa|1
+menara|Menara|Gelap|menara|super|gradasi|FF9D5C,1C57A8|FFFFFF|FFE2A0|FFFFFF|kiri|space|kotak|1
+ngarai|Ngarai Kertas|Gelap|ngarai_kertas|lembut|warna|EA5A6F,FF8A5C,B83A86,7A4DB0|FFF3E0|FFB86B|FFFFFF|tengah|josefin|tanpa|1
+kubus|Kubus Neon|Gelap|kubus|kotak|gradasi|FF8A6B,7A35E0|FFFFFF|FFD98A|FFFFFF|papan|orbitron|kotak|1
+petakertas|Peta Kertas|Terang|topografi|super|isi|FFFFFF|2F6F73|D9552A|3A2E20|kata|space|kotak|1
+embun|Embun|Gelap|embun|bulat|kaca|55FFFFFF|FFFFFF|FFFFFF|FFFFFF|tumpuk|inter|pil|1
+gelembung|Gelembung|Terang Lucu|gelembung|bulat|kaca|66FFFFFF|4A3A8A|C2407A|33285E|tengah|comfortaa|pil|1.04
+balon|Balon Udara|Terang Alam|balon|bulat|warna|E8453C,1F6F8B,F0962A,7A3FA0|FFFFFF|FFF1DC|FFFFFF|kiri|quicksand|pil|1
+laut|Laut Senja|Gelap Alam|laut|super|kaca|38FF9A72|FFFFFF|FFC27A|FFFFFF|tengah|raleway|kotak|1
+pulau|Pulau Kecil|Gelap Alam|pulau|tetes|isi|FFFFFF|0F7FB8|FFF0D0|FFFFFF|besar|quicksand|pil|1
+gunung|Gunung dan Danau|Terang Alam|gunung|segi6|isi|FFF4EA|4D5A78|FFE0C4|FFFFFF|tengah|josefin|kotak|1
+pinus|Hutan Pinus|Gelap Alam|pinus|bulat|garis|EAF6EF|EAF6EF|EAF6EF|FFFFFF|kata|josefin|tanpa|1
+teratai|Teratai|Gelap Alam|teratai|bunga|warna|E8508F,F78DB6,2F8F6A|FFFFFF|FF9FC4|FFFFFF|tengah|garamond|tanpa|1.02
+monstera|Monstera|Gelap Alam|monstera|daun|isi|F3FBEF|136546|C5F0A8|FFFFFF|papan|quicksand|kotak|1
+koi|Kolam Koi|Gelap Alam|koi|bulat|warna|FF5A24,F2B02E,F6F1EA|0C3F46|FFB347|FFFFFF|papan|serif|pil|1
+garisemas|Garis Emas|Gelap|emas_hitam|super|garis|FFC766|FFC766|FFC766|FFF3DC|jarum|garamond|tanpa|1
+senar|Senar|Gelap|senar|bulat|garis|FF6B85,FFA15C,FFD166,5AD4E6,8A9BFF,C78BFF|FFFFFF|FFD166|FFFFFF|besar|raleway|tanpa|1
+uburubur|Ubur-Ubur|Gelap Alam|ubur|bulat|garis|FF9BE4,8FB4FF|FF9BE4|FF9BE4|FFFFFF|cincin|space|tanpa|1
+neon|Lorong Neon|Gelap|lorong_neon|kotak|garis|FF5C98,FFC24D,4DFFC0,4DCBFF,B07AFF|FFFFFF|4DFFC0|FFFFFF|tumpuk|orbitron|tanpa|1
+bara|Bara|Gelap|fajar_gelap|super|isi|17131F|FF9D5C|FF8A4D|FFFFFF|tumpuk|bebas|tanpa|1
+gerhana|Gerhana|Gelap Angkasa|gerhana|bulat|polos|FFFFFF|FFFFFF|B8C8FF|FFFFFF|kiri|space|tanpa|1
+planet|Planet|Gelap Angkasa|planet|bulat|gradasi|FFB37A,7A3F9A|FFFFFF|FFC58A|FFFFFF|cincin|orbitron|tanpa|1
+aurora|Aurora|Gelap Angkasa|aurora|super|kaca|3850FFC0|E6FFF6|7AFFC8|FFFFFF|besar|raleway|kotak|1
+paus|Paus Bintang|Gelap Angkasa Lucu|paus|awan|kaca|50FFFFFF|FFFFFF|E0D0FF|FFFFFF|kiri|comfortaa|pil|1.02
+astronot|Memancing Bintang|Gelap Angkasa Lucu|astronot|lembut|empuk|FFD257,FF8FB8,6FB8FF,9A8CFF|1D1F5A|FFE27A|FFFFFF|tengah|titan|pil|1.02
+mimpi|Bulan Mimpi|Gelap Lucu|sabit|awan|empuk|FFB0D0,FFD257,9FC8FF,C3A6FF|3A2A6E|FFE08A|FFFFFF|tengah|comfortaa|pil|1.04
+kucing|Kucing Oren|Terang Lucu|kucing|lengkung|empuk|FF9A5C,63AEB6,FF8FA0,FFC06B|FFFFFF|E8683A|5A3428|kiri|titan|pil|1.02
+kaktus|Kaktus|Terang Lucu|kaktus|lengkung|warna|E2603F,2F8F6A,2F6F8F,E8A23D|FFFFFF|B8432A|5A2A1E|tengah|quicksand|kotak|1
+lentera|Lentera Ramadan|Gelap Islami|lentera|segi6|warna|E8505F,E8A52F,1FA89F,8A5CE0|FFFFFF|FFCF7A|FFFFFF|tengah|serif|tanpa|1.02
+lorongcahaya|Lorong Cahaya|Gelap Islami|lorong|lengkung|tepi|0F1F4F,F0C67A|F0C67A|F0C67A|FFF6E0|jarum|garamond|kotak|1
