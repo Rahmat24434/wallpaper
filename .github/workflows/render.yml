@@ -1,0 +1,32 @@
+name: Render wallpaper
+on: {push: {paths: ['.github/workflows/render.yml']}}
+permissions: {contents: write}
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy: {fail-fast: false, matrix: {ke: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: |
+          echo '762e132faee885bc196c950ecd59ee9170d055a983200d69dfaeeeecb2624d48  sumber.zip' | sha256sum -c
+          mkdir s && cd s && unzip -q ../sumber.zip
+          sudo apt-get update -q && sudo apt-get install -yq libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 libxfixes3 libxxf86vm1 > /dev/null
+          pip install -q bpy==5.3.1 numpy scipy scikit-image shapely pillow
+          python buat.py ../hasil ${{ matrix.ke }} 17 semua
+      - uses: actions/upload-artifact@v4
+        with: {name: 'h${{ matrix.ke }}', path: hasil, retention-days: 3}
+  kumpul:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: /tmp/h, merge-multiple: true}
+      - run: |
+          cp -r /tmp/h/. .
+          git config user.name 'github-actions[bot]'; git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add -A; git commit -qm 'Hasil render'; git pull -q --rebase; git push -q
