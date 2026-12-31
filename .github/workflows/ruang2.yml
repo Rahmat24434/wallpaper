@@ -1,0 +1,34 @@
+name: Panggang ruangan umum
+on: {push: {paths: ['.github/workflows/ruang2.yml']}}
+permissions: {contents: write}
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy: {fail-fast: false, matrix: {r: [masjid, gereja, kelas, hotel, pasar, perpus, bioskop, polisi, gym]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: |
+          echo 'd77fdee73682171bb577ad71e3ca98b2810c405c28d19fb29d648f6c25212a61  ruang2.zip' | sha256sum -c
+          mkdir s && cd s && unzip -q ../ruang2.zip
+          git clone -q --depth 1 https://github.com/Rahmat24434/rahmat24434.github.io.git /tmp/hub
+          sudo apt-get update -q && sudo apt-get install -yq libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 libxfixes3 libxxf86vm1 > /dev/null
+          pip install -q bpy==5.3.1 numpy scipy pillow pyoidn
+          JARING=/tmp/hub/tabalong/jaring2/ python panggang.py ${{ matrix.r }} 4096 48 ../hasil | tail -30
+          ls -la ../hasil
+      - uses: actions/upload-artifact@v4
+        with: {name: 'r${{ matrix.r }}', path: hasil, retention-days: 3}
+  kumpul:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: /tmp/h, merge-multiple: true}
+      - run: |
+          git config user.name 'github-actions[bot]'; git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git checkout -q --orphan ruang2-jadi; git rm -rfq .; rm -f ruang2.zip; mkdir ruang; cp -r /tmp/h/. ruang/
+          git add ruang; git commit -qm 'Hasil panggang ruangan'; git push -qf origin ruang2-jadi
